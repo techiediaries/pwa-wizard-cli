@@ -1,0 +1,26 @@
+{
+  "name": "pwa-wizard-cli",
+  "version": "1.0.0",
+  "description": "An interactive, zero-dependency CLI tool to instantly convert any HTML file into a Progressive Web App (PWA).",
+  "main": "index.js",
+  "bin": {
+    "pwa-wizard": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "pwa",
+    "manifest",
+    "service-worker",
+    "generator",
+    "cli",
+    "progressive-web-app"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/pwa-wizard-cli.git"
+  }
+}
