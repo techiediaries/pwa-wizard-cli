@@ -43,3 +43,5 @@ If you prefer to install it globally on your machine:
 npm install -g pwa-wizard-cli
 pwa-wizard
 ```
+
+Made by boucode from 10xdev.blog
