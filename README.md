@@ -18,9 +18,10 @@ It automatically scans your directory for HTML files, extracts existing meta tag
 
 You can run this tool instantly in any directory using `npx`:
 
-\`\`\`
+```bash
 npx pwa-wizard-cli
-\`\`\`
+```
+
 
 ### How it works
 
@@ -38,7 +39,7 @@ npx pwa-wizard-cli
 
 If you prefer to install it globally on your machine:
 
-\`\`\`
+```bash
 npm install -g pwa-wizard-cli
 pwa-wizard
-\`\`\`
+```
